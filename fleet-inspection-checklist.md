@@ -1,6 +1,6 @@
 # Fleet Inspection Checklist (one per bike)
 
-Florence E-Bike Repair - Tommy - thomas.penacho@gmail.com - Phone: [PHONE]
+Florence E-Bike Repair - Tommy - thomas.penacho@gmail.com
 
 | | |
 |---|---|
